@@ -1,0 +1,28 @@
+# Model Weights (Do not push large binaries to Git)
+sam2_hiera_large.pt
+
+# Python Environment
+.venv/
+venv/
+ENV/
+*.pyc
+__pycache__/
+
+# macOS System Files
+.DS_Store
+
+# Temporary Test Data & Pipeline Outputs
+test_data/
+test_output/
+test_output_yolo/
+test_output_app/
+outputs/
+Dataset_v*/
+
+# IDE Configurations
+.vscode/
+.idea/
+
+test_output_api/
+test_output_verify/
+train/

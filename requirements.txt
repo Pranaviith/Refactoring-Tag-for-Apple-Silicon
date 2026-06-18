@@ -1,0 +1,16 @@
+# Tag-Forge Engine — minimal dependencies (SAM2 + Gradio + API)
+
+torch>=2.3.0
+torchvision>=0.18.0
+
+gradio>=4.40.0,<5.0.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+
+pillow>=10.4.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+pyyaml>=6.0.0
+
+# SAM2 installed via git in setup_env.sh
